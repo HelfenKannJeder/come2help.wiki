@@ -44,6 +44,7 @@ The following endpoints should be provided by the Backend.
     /login (to be defined for OAuth)
 
 inPhase2:
+
     /organisation/list [GET] all organisations to display on website
     /organisation/full [GET] all organisations with full information (if enough privileges)
 

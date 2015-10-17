@@ -1,5 +1,5 @@
 # By organisation
-People which are not affine to the internet might call the organisation to offer help. A organisation can register this person. 
+People which are not affine to the internet might call the organisation to offer help. An organisation can register this person. 
 Mandatory information
 * given name
 * surname
@@ -8,7 +8,7 @@ Mandatory information
 * phone number or email
 
 # by user
-Internet-affine users might register themselves either via a dedicated account or via their facebook/google accounts
+Internet-affine users might register themselves either via a dedicated account or via their facebook/google accounts (oauth)
 ### by email
 * given name
 * surname

@@ -10,6 +10,7 @@ Mandatory information
 # by user
 Internet-affine users might register themselves either via a dedicated account or via their facebook/google accounts (oauth)
 ### by email
+Mandatory information
 * given name
 * surname
 * over 18
@@ -18,6 +19,7 @@ Internet-affine users might register themselves either via a dedicated account o
 * password
 
 ### by oauth
+Mandatory information
 * given name
 * surname
 * over 18

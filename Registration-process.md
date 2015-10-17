@@ -1,4 +1,4 @@
-# By organisation
+# By organisation (phase 2)
 People which are not affine to the internet might call the organisation to offer help. An organisation can register this person. 
 Mandatory information
 * given name
@@ -7,7 +7,7 @@ Mandatory information
 * zip code
 * phone number or email
 
-# by user
+# by user (phase 1)
 Internet-affine users might register themselves either via a dedicated account or via their facebook/google accounts (oauth)
 ### by email
 Mandatory information

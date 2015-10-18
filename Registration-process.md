@@ -25,9 +25,9 @@ Mandatory information
 * over 18
 * zip code
 * oauth-id
+* either email or phone number if not already given via oauth
 
 
-# Open questions
+# To keep in mind for later phases
 * How about users which were registered by an organisation but would like to login online? Should it be possible that the organisation adds his email and a generated password which is sent to the email automatically? (most probably not in phase 1 or 2)
 * What if users which were registered by an organisation create another account online without telling anyone. They might appear twice in the list of possible volunteers. We might need a matching algorithm (most probably not in phase 1 or 2)
-* Registration via oauth: Do we have the email automatically if someone logs in via oauth? We need either the phone number or the email so organisations can get in touch with them.
